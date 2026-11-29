@@ -1,0 +1,12 @@
+# 下载产物与临时文件
+downloads/
+*.mp4
+*.part
+*.meta.json
+result.json
+.ytdlp_*/
+
+# 敏感凭证（切勿提交）
+cookies.txt
+*.cookies
+.env
